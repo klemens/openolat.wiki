@@ -1,6 +1,7 @@
 # OpenOLAT-PA
 
 This repository contains a clone of the official OpenOLAT hg repository in the master branch.
+
 If you want to use this repository as an OpenOLAT repository and it doesn't contain the latest version, feel free to create a issue for it and we try to update as soon as possible.
 
 ## PA extension (xman)
