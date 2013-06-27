@@ -1,4 +1,4 @@
-Besides the clone of the official OpenOLAT hg repository this git repository contains some other extensions developed at University of Leipzig.
+Besides the clone of the official [OpenOLAT hg repository](http://hg.openolat.org/openolat/) this git repository contains some other extensions developed at University of Leipzig.
 
 ## OpenOLAT
 
