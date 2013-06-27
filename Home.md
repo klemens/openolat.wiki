@@ -5,7 +5,7 @@ This repository contains a clone of the official OpenOLAT hg repository in the m
 The repository is updated automatically every two hours. If this fails and some new changes are missing, feel free to create an issue for it or contact me directly.
 
 ```sh
-git clone git://github.com/klemens/openolat-pa.git
+git checkout master
 ```
 
 ## [SimpleShibboleth](wiki/SimpleShibboleth) authenticator
@@ -18,7 +18,7 @@ git checkout shibboleth
 
 ## [xman](http://pcai042.informatik.uni-leipzig.de/~swp13-olat) exam management and registration
 
-The xman extension (OpenOLAT-PA) is developed in the xman branch.
+The xman extension (OpenOLAT-PA) provides a new repository entry `Exam` which can be used to provide registration for oral and written exams for students. It includes some nice additions like earmarking (lecturer must approve registration) and electronic student files which record all previous exams including their marks and comments by the lecturer.
 
 ```sh
 git checkout xman
