@@ -1,4 +1,4 @@
-# OpenOLAT
+## OpenOLAT
 
 This repository contains a clone of the official OpenOLAT hg repository in the master branch.
 
