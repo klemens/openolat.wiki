@@ -10,11 +10,11 @@ __Warning:__ This can be dangerous, because the matching is only done by
 username without further checks!
 
 For security reasons, this authenticator only uses attributes passed by environment variable. Passing by header is __not__ supported, because these can be set by the user and are not trustworthy without further checks.<br />
-So make sure your reverse proxy (eg Apache) is passing the right attributes)!
+So make sure your reverse proxy (eg Apache) is passing the right attributes!
 
 ## Installing automatically ##
 
-If you are using git to maintain you OpenOLAT instance code, simply merge the branch `shibboleth` into your working branch. This will replace the integrated Shibboleth authenticator. (by using its url, see below for more details)
+If you are using git to maintain your OpenOLAT instance, simply merge the branch `shibboleth` into your working branch. This will replace the integrated Shibboleth authenticator. (by using its url, see below for more details)
 
 ## Installing manually ##
 
@@ -55,7 +55,7 @@ simpleShibboleth.path=shiburl
 simpleShibboleth.migrateUsers=false
 ```
 
-To control the mapping between Shibboleth and OpenOLAT attributes, see the `_spring/simpleShibbolethContext.xml`. There are some examples and the mapping `uid` -> `username` is activated by default.
+To control the mapping between Shibboleth and OpenOLAT attributes, see the included `_spring/simpleShibbolethContext.xml`. There are some examples and the mapping `uid` -> `username` is activated by default.
 
 ## Licence ##
 
