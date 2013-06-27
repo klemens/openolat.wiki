@@ -1,6 +1,4 @@
-I am using [hg-fast-export](https://github.com/barak/hg-fast-export) to convert the official [OpenOLAT hg repository](http://hg.openolat.org/openolat/) into git.
-
-I am using the following cron script to update the repository every two hours: (This also notifies me of new and changed tags)
+I am using [hg-fast-export](https://github.com/barak/hg-fast-export) to convert the official [OpenOLAT hg repository](http://hg.openolat.org/openolat/) into git and the following cron script to update the repository every two hours: (This also notifies me of new and changed tags)
 
 ```sh
 #!/bin/sh
