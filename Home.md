@@ -20,8 +20,10 @@ git checkout shibboleth
 
 The xman extension (OpenOLAT-PA) provides a new repository entry `Exam` which can be used to provide registration for oral and written exams for students. It includes some nice additions like earmarking (lecturer must approve registration) and electronic student files which record all previous exams including their marks and comments by the lecturer.
 
+Unfortunately only a German translation is available currently, but an English one is planed!
+
 ```sh
 git checkout xman
 ```
 
-There is a [user manual](https://github.com/klemens/xman-manual-de) and a [css snippet](wiki/xman-css) to hide non-exam related items in the OpenOLAT user interface.
+There is a german [user manual](http://pcai042.informatik.uni-leipzig.de/~swp13-olat/files/Handbuch.pdf) ([source](https://github.com/klemens/xman-manual-de)) and a [css snippet](wiki/xman-css) to hide non-exam related items in the OpenOLAT user interface.
