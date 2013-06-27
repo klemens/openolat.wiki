@@ -21,10 +21,9 @@ if [ "$tags" != "`git tag`"  ]; then
 fi
 ```
 
-This script assumes the following directory structure:
+This script assumes the following basic directory structure:
 ```none
 /path/to/gitrepo
-   |-- .git
    |-- fast-export
    |   |-- .git
    |   `-- hg-fast-export.sh
