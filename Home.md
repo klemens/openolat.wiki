@@ -1,6 +1,6 @@
-## OpenOLAT
+Besides the clone of the official OpenOLAT hg repository this git repository contains some other extensions developed at University of Leipzig.
 
-This repository contains a clone of the official OpenOLAT hg repository in the master branch.
+## OpenOLAT
 
 The repository is updated automatically every two hours. If this fails and some new changes are missing, feel free to create an issue for it or contact me directly.
 
