@@ -1,12 +1,22 @@
-# OpenOLAT-PA
+# OpenOLAT
 
 This repository contains a clone of the official OpenOLAT hg repository in the master branch.
 
-If you want to use this repository as an OpenOLAT repository and it doesn't contain the latest version, feel free to create a issue for it and we try to update as soon as possible.
+The repository is updated automatically every two hours. If this fails and some new changes are missing, feel free to create an issue for it or contact me directly.
 
 ### Clone OpenOLAT
 ```sh
-git clone git://github.com/klemens/openolat-pa.git -b master
+git clone git://github.com/klemens/openolat-pa.git
+```
+
+## Simple Shibboleth authenticator
+
+Because the included Shibboleth authenticator was too complicated and had some hardcoded values for swiss universities, we decided to write our own simple authenticator. It can be included entirely using spring and providing the necessary config in olat.local.properties. See the included README for more details.
+
+### Clone SimpleShibboleth
+Use `checkout shibboleth` if you already cloned the repository. Otherwise use the following command to clone OpenOLAT including the authenticator:
+```sh
+git clone git://github.com/klemens/openolat-pa.git -b shibboleth
 ```
 
 ## PA extension (xman)
@@ -14,6 +24,7 @@ git clone git://github.com/klemens/openolat-pa.git -b master
 The OpenOLAT-PA extension is developed in the xman branch. For more information, see http://pcai042.informatik.uni-leipzig.de/~swp13-olat
 
 ### Clone xman
+Use `checkout xman` if you already cloned the repository. Otherwise use the following command to clone OpenOLAT including xman:
 ```sh
 git clone git://github.com/klemens/openolat-pa.git -b xman
 ```
