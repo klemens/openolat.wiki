@@ -1,6 +1,6 @@
 Besides the clone of the official [OpenOLAT](http://www.openolat.org/) hg [repository](http://hg.openolat.org/openolat/) this git repository contains some other extensions developed at University of Leipzig.
 
-## OpenOLAT
+## [OpenOLAT](http://www.openolat.org/)
 
 The repository is [updated automatically](wiki/Automatic-OpenOLAT-update) every two hours. If this fails and some new changes are missing, feel free to create an issue for it or contact me directly.
 
