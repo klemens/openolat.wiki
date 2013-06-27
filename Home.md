@@ -2,7 +2,7 @@ Besides the clone of the official OpenOLAT hg repository this git repository con
 
 ## OpenOLAT
 
-The repository is updated automatically every two hours. If this fails and some new changes are missing, feel free to create an issue for it or contact me directly.
+The repository is [updated automatically](wiki/Automatic-OpenOLAT-update) every two hours. If this fails and some new changes are missing, feel free to create an issue for it or contact me directly.
 
 ```sh
 git checkout master
