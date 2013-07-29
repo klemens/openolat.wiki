@@ -6,7 +6,9 @@ I am using [hg-fast-export](https://github.com/frej/fast-export) to convert the 
 # update hg repo
 cd /path/to/baregitrepo/hg
 hg pull > /dev/null
-cd ..
+
+# go to bare git repo
+cd /path/to/baregitrepo
 
 # save old tags
 tags=`git tag`
