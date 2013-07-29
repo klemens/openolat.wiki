@@ -4,7 +4,7 @@ I am using [hg-fast-export](https://github.com/frej/fast-export) to convert the 
 #!/bin/sh
 
 # update hg repo
-cd /path/to/gitrepo/hg
+cd /path/to/baregitrepo/hg
 hg pull > /dev/null
 cd ..
 
@@ -23,7 +23,7 @@ fi
 
 This script assumes the following basic directory structure:
 ```none
-/path/to/gitrepo
+/path/to/baregitrepo
    |-- fast-export
    |   |-- .git
    |   `-- hg-fast-export.sh
