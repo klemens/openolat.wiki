@@ -32,7 +32,8 @@ div#ddportfolioParent {
     display: none !important;
 }
 /* This hack should be replaced */
-a[title='Visitenkarte anderer Benutzer'] {
+a[title='Visitenkarte anderer Benutzer'],
+a[title='Meine Buchungen'] {
     display: none !important;
 }
 
