@@ -16,6 +16,14 @@ Because the included Shibboleth authenticator was too complicated and had some h
 git checkout shibboleth
 ```
 
+## [UserInfoInterceptor](wiki/UserInfoInterceptor)
+
+If you use a login mechanism that does not provide the name (and student number) of an user, this interceptor forces the user to enter this information upon first login.
+
+```sh
+git checkout userInfoInterceptor
+```
+
 ## [xman](http://pcai042.informatik.uni-leipzig.de/~swp13-olat) exam management and registration
 
 The xman extension (OpenOLAT-PA) provides a new repository entry `Exam` which can be used to provide registration for oral and written exams for students. It includes some nice additions like earmarking (lecturer must approve registration) and electronic student files which record all previous exams including their marks and comments by the lecturer.
