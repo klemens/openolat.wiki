@@ -8,6 +8,8 @@ The repository is [updated automatically](wiki/Automatic-OpenOLAT-update) every 
 git checkout master
 ```
 
+**Note**: Because the project is configured to generate build-numbers form the underlying hg repository, you cannot directly compile from a git clone unless you apply this patch: [Change_repository_type_to_git.patch](wiki/Change_repository_type_to_git.patch)
+
 ## [SimpleShibboleth](wiki/SimpleShibboleth) authenticator
 
 Because the included Shibboleth authenticator was too complicated and had some hardcoded values for swiss universities, we decided to write our own simple authenticator. It can be included entirely using spring and providing the necessary config in olat.local.properties. See the included README for more details.
