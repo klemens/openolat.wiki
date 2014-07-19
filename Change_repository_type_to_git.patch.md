@@ -1,17 +1,6 @@
 ```patch
-commit bcb4255b6526df53c433d02e103df8ea1055a1fb
-Author: Klemens Schölhorn <klemens@schoelhorn.eu>
-Date:   Thu Mar 13 17:47:34 2014 +0100
-
-    Change repository type to git for automatic build number generation
-
-    OpenOLAT now uses buildnumber-maven-plugin to generate a build-number based on the
-    current repository id. Because we are using a converted hg repository, we have
-    to change that to use our git repo, otherwise the plugin complains, that it cannot
-    find the specified hg repository.
-
 diff --git a/pom.xml b/pom.xml
-index 82cf460..b88fd68 100644
+index d58fce3..0870d30 100644
 --- a/pom.xml
 +++ b/pom.xml
 @@ -46,9 +46,9 @@
@@ -27,7 +16,15 @@ index 82cf460..b88fd68 100644
  	</scm>
  	<mailingLists>
  		<mailingList>
-@@ -1327,13 +1327,12 @@
+@@ -72,6 +72,7 @@
+ 		<org.postgresql.version>9.1-901.jdbc4</org.postgresql.version>
+ 		<org.infinispan.version>5.2.7.Final</org.infinispan.version>
+ 		<lucene.version>4.5.1</lucene.version>
++		<maven.build.timestamp.format>yyyyMMddHHmm</maven.build.timestamp.format>
+ 
+ 	    <!-- properties for testing and Q&A -->
+ 	    <!-- by default no tests are executed so far (April 2011). Use appropriate profiles and properties on the command line -->
+@@ -1222,13 +1223,12 @@
  					<execution>
  						<phase>validate</phase>
  						<goals>
@@ -43,7 +40,7 @@ index 82cf460..b88fd68 100644
  				</configuration>
  			</plugin>
  		</plugins>
-@@ -1364,9 +1363,9 @@
+@@ -1259,9 +1259,9 @@
  								<addDefaultImplementationEntries>true</addDefaultImplementationEntries>
  							</manifest>
  							<manifestEntries>
@@ -55,5 +52,4 @@ index 82cf460..b88fd68 100644
  								<Implementation-Build>${buildNumber}</Implementation-Build>
  							</manifestEntries>
  						</archive>
-
 ```
