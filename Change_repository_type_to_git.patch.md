@@ -1,4 +1,5 @@
-```patch--- a/pom.xml
+```patch
+--- a/pom.xml
 +++ b/pom.xml
 @@ -46,9 +46,9 @@
  		<url>http://jira.openolat.org</url>
