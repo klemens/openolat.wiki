@@ -10,9 +10,17 @@ git checkout master
 
 **Note**: Because the project is configured to generate build-numbers form the underlying hg repository, you cannot directly compile from a git clone unless you apply this patch: [Change_repository_type_to_git.patch](wiki/Change_repository_type_to_git.patch)
 
+## [Autolat](https://github.com/klemens/openolat/tree/autolat/src/main/java/de/htwk/autolat/)
+
+[Autotool](http://www.imn.htwk-leipzig.de/~waldmann/autotool/) integration for OpenOLAT. See the included [README](https://github.com/klemens/openolat/blob/autolat/src/main/java/de/htwk/autolat/README.md) for more details.
+
+```sh
+git checkout autolat
+```
+
 ## [SimpleShibboleth](wiki/SimpleShibboleth) authenticator
 
-Because the included Shibboleth authenticator was too complicated and had some hardcoded values for swiss universities, we decided to write our own simple authenticator. It can be included entirely using spring and providing the necessary config in olat.local.properties. See the included README for more details.
+Because the included Shibboleth authenticator was too complicated and had some hardcoded values for swiss universities, we decided to write our own simple authenticator. It can be included entirely using spring and providing the necessary config in olat.local.properties. See the included [README](https://github.com/klemens/openolat/blob/shibboleth/src/main/java/de/unileipzig/shibboleth/README.md) for more details.
 
 ```sh
 git checkout shibboleth
