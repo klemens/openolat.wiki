@@ -26,9 +26,9 @@ Because the included Shibboleth authenticator was too complicated and had some h
 git checkout shibboleth
 ```
 
-## [UserInfoInterceptor](wiki/UserInfoInterceptor)
+## [UserInfoInterceptor](https://github.com/klemens/openolat/tree/userInfoInterceptor/src/main/java/de/unileipzig/UserInfoInterceptor)
 
-If you use a login mechanism that does not provide the name (and student number) of an user, this interceptor forces the user to enter this information upon first login.
+If you use a login mechanism that does not provide the name (and student number) of an user, this interceptor forces the user to enter this information upon first login. See the included [README](https://github.com/klemens/openolat/blob/userInfoInterceptor/src/main/java/de/unileipzig/UserInfoInterceptor/README.md) for more details.
 
 ```sh
 git checkout userInfoInterceptor
