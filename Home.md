@@ -18,7 +18,7 @@ git checkout master
 git checkout autolat
 ```
 
-## [SimpleShibboleth](wiki/SimpleShibboleth) authenticator
+## [SimpleShibboleth](https://github.com/klemens/openolat/tree/shibboleth/src/main/java/de/unileipzig/shibboleth) authenticator
 
 Because the included Shibboleth authenticator was too complicated and had some hardcoded values for swiss universities, we decided to write our own simple authenticator. It can be included entirely using spring and providing the necessary config in olat.local.properties. See the included [README](https://github.com/klemens/openolat/blob/shibboleth/src/main/java/de/unileipzig/shibboleth/README.md) for more details.
 
@@ -34,7 +34,7 @@ If you use a login mechanism that does not provide the name (and student number)
 git checkout userInfoInterceptor
 ```
 
-## [xman](http://pcai042.informatik.uni-leipzig.de/~swp13-olat) exam management and registration
+## [xman](https://github.com/klemens/openolat/tree/xman/src/main/java/de/unileipzig/xman) exam management and registration
 
 The xman extension (OpenOLAT-PA) provides a new repository entry `Exam` which can be used to provide registration for oral and written exams for students. It includes some nice additions like earmarking (lecturer must approve registration) and electronic student files which record all previous exams including their marks and comments by the lecturer.
 
